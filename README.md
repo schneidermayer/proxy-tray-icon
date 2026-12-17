@@ -1,6 +1,8 @@
-# ProxyTray (Swift menu bar agent)
+# <img src="docs/images/icon.png" width="44" align="absmiddle" alt=""> ProxyTray
 
 A small Swift 5 menu bar agent that starts an SSH dynamic tunnel with public-key authentication, exposes it as a system SOCKS proxy on `127.0.0.1:1080`, and switches the macOS proxy settings between a whitelist-driven PAC file or a route-all mode. The status-bar icon dims when inactive and is fully opaque when active.
+
+![ProxyTray menu bar dropdown and SSH settings](docs/images/screenshot.png)
 
 ## Build & run
 1. Make sure Xcode command line tools and a valid Developer ID Application signing identity are installed. The build script selects an available identity; set `CODE_SIGN_IDENTITY` to its full name or SHA-1 hash to choose explicitly.
