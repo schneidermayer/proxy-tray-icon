@@ -56,6 +56,7 @@ cat > "$APP/Contents/Info.plist" <<'EOF'
     <key>CFBundleExecutable</key><string>ProxyTray</string>
     <key>CFBundleIdentifier</key><string>net.hsch.proxytray</string>
     <key>CFBundleName</key><string>ProxyTray</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
     <key>CFBundleVersion</key><string>APP_VERSION_PLACEHOLDER</string>
     <key>CFBundleShortVersionString</key><string>APP_VERSION_PLACEHOLDER</string>
     <key>CFBundleIconFile</key><string>ICON_NAME_PLACEHOLDER</string>
