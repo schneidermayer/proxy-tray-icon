@@ -2,6 +2,8 @@
 
 A small Swift 5 menu bar agent that starts an SSH dynamic tunnel with public-key authentication, exposes it as a system SOCKS proxy on `127.0.0.1:1080`, and switches the macOS proxy settings between a whitelist-driven PAC file or a route-all mode. The status-bar icon dims when inactive and is fully opaque when active.
 
+[Download 1.4](https://github.com/schneidermayer/proxy-tray-icon/releases/download/1.4/ProxyTray-1.4-arm64.zip) · Apple silicon · macOS 12+ · signed and notarized
+
 ![ProxyTray menu bar dropdown and SSH settings](docs/images/screenshot.png)
 
 ## Build & run
@@ -12,7 +14,7 @@ A small Swift 5 menu bar agent that starts an SSH dynamic tunnel with public-key
 
 ### Build a standalone app bundle
 If you want a double-clickable `.app` without manual steps:
-1. Keep the base release number in `VERSION` (current: `1.3`) and commit the scoped changes before building.
+1. Keep the base release number in `VERSION` (current: `1.4`) and commit the scoped changes before building.
 2. Build with the number of commits since the latest release tag:
 
    ```sh
